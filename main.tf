@@ -19,7 +19,7 @@ resource "aws_s3_bucket" "lab" {
   tags = {
     Name        = var.bucket_name
     Environment = "prod"
-    Owner       = "security-team"
+    Owner       = "security ops team"
     Classification = "internal"
   }
 }
